@@ -1,6 +1,6 @@
 # Engineering Retrospective
 
-Engineering Retrospective 是一套可直接发布到 GitHub 并供他人复用的 GitHub Copilot Agent 自定义能力，用来把一次实现、修复、排障或运维操作整理成证据驱动的工程复盘文档。
+Engineering Retrospective 用来把一次实现、修复、排障或运维操作整理成证据驱动的工程复盘文档。
 
 这套方案包含四层能力：
 
