@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./.github/hooks/scripts/engineering_retrospective_reminder.sh session-start",
+        "cwd": ".",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./.github/hooks/scripts/engineering_retrospective_reminder.sh stop",
+        "cwd": ".",
+        "timeout": 10
+      }
+    ]
+  }
+}
